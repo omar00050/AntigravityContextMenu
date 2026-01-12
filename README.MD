@@ -2,7 +2,7 @@
 
 A clean, production-ready solution for adding "Open with Antigravity" to the Windows context menu for programming and code files.
 
-This is the second version of the idea, the first being from Ahmed Fawzy @fawzy0z.
+This is the second version of the idea, the first being from Ahmed Fawzy https://github.com/fawzy0z >>  🤍 [fawzy0z](https://github.com/fawzy0z).
 
 ## Features
 
@@ -214,5 +214,6 @@ If you encounter issues:
 4. Try restarting your computer
 
 ## Credits
+
 
 Created for use with Antigravity code editor.
